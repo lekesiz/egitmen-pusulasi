@@ -16,6 +16,12 @@ Qualiopi süreç referansını, eğitmen yetiştirmeyi ve eğitim içeriğinin k
 
 Site ve genel el kitabı sürümü **1.2.0**; bütünleşik eğitmen çerçevesi **1.1.0**. Kurulu becerinin **1.5.0** sürümü bu içeriğe eşlenmiştir; tam beceri paketi ve eğitmene özel SAHA anahtarları bu depoda bulunmaz. Önceki sürümlerin indirmeleri tarihli başvuru olarak korunur.
 
+## Railway yayını
+
+`Staticfile`, yalnız `dist/` klasörünü sunar. `railpack.json` statik dosya sağlayıcısını seçer; Railpack sunucuyu hazırlar. Uygulama `#/...` adresleriyle gezindiğinden sunucuda sayfa yönlendirme yedeği gerekmez; var olmayan bir indirme gerçek 404 yanıtı verir.
+
+Railway hizmeti `lekesiz/egitmen-pusulasi` deposunun `main` dalına bağlanır. Katılımcı veri tabanı veya gizli ortam değişkeni gerekmez. `.openai/hosting.json`, önceki Sites yayınının kimliğidir ve Railway tarafından kullanılmaz.
+
 ## Yerelde çalıştırma
 
 Proje statik HTML, CSS ve JavaScript modülleri kullanır; paket kurulumu veya derleme gerektirmez. Python 3 ile depo kökünden çalıştırın:
