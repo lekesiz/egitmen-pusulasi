@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10263c">
+<meta name="description" content="Her eğitime uyarlanabilir eğitmen kalite el kitabı. A–Z süreç, öğretim yöntemleri, eğitmen gelişimi, program tasarımı ve kullanılabilir form şablonları.">
+<title>Eğitmen Pusulası — Eğitim Kalite El Kitabı</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=1.2.0">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<aside id="sidebar" class="sidebar" aria-label="Ana gezinme"></aside>
+<div class="workspace"><header id="topbar" class="topbar"></header><main id="main" tabindex="-1"><div class="loading">Eğitmen kalite rehberi yükleniyor…</div></main><footer id="footer" class="footer"></footer></div>
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="dialog-head"><h2 id="search-title">El kitabında ara</h2><button class="icon-btn" data-action="search-close" aria-label="Aramayı kapat">×</button></div><label class="search-label" for="global-search">Etap, yöntem, form veya durum</label><input id="global-search" type="search" placeholder="Örneğin: rubrik, erişilebilirlik, Plan B" autocomplete="off"><div id="search-results"></div></dialog>
+<dialog id="confirm-dialog" aria-labelledby="confirm-title"><div class="dialog-head"><h2 id="confirm-title">Program taslağını kaldır</h2><button class="icon-btn" data-action="confirm-close" aria-label="Pencereyi kapat">×</button></div><p id="confirm-message"></p><div class="button-row"><button class="button secondary" data-action="confirm-close">Vazgeç</button><button class="button danger" data-action="delete-confirmed">Bu taslağı kaldır</button></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<input id="import-file" type="file" accept="application/json,.json" hidden>
+<script type="module" src="app.mjs?v=1.2.0"></script>
+</body></html>

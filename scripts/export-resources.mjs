@@ -1,0 +1,11 @@
+import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {bookHtml,formHtml,planHtml} from '../dist/exports.mjs';
+import {examplePlan,VERSION,RESOURCE_FILES} from '../dist/core.mjs';
+const root=new URL('../dist/downloads/',import.meta.url);
+const data=JSON.parse(await readFile(new URL('../dist/content.json',import.meta.url),'utf8'));
+if(data.version!==VERSION)throw Error('İçerik ve uygulama sürümü farklı.');
+await mkdir(new URL('formlar/',root),{recursive:true});
+await writeFile(new URL(RESOURCE_FILES.book,root),bookHtml(data));
+for(const form of data.forms)await writeFile(new URL(`formlar/${form.id}_Genel_Form_Sablonu.html`,root),formHtml(form,undefined,data));
+await writeFile(new URL(RESOURCE_FILES.sample,root),planHtml({...examplePlan(),id:'KURGUSAL-ORNEK-01'},data));
+console.log(`El kitabı, ${data.forms.length} boş form ve bir kurgusal program örneği üretildi.`);

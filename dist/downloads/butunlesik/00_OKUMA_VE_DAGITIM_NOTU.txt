@@ -1,0 +1,25 @@
+BÜTÜNLEŞİK EĞİTMEN VE EĞİTİM KALİTE SİSTEMİ — 1.1.0
+9 Aralık 2026
+
+BAŞLANGIÇ
+00_BURADAN_BASLAYIN.html dosyasını açın. El kitabını okuyun; 02 atölye planı ve 06 başlatma planıyla kendi eğitim projenizi oluşturun.
+
+HAZIRLANAN ÇALIŞMA
+25 sayfalık Word/PDF el kitabı; 13 bölüm; 26 A–Z etap; 8 geçiş kapısı; 8 eğitmen yetkinliği ve 24 gösterge; 16 yöntem; 35 net saatlik 10 atölye; 10 kurgusal vaka; 14 pedagojik araç ve 6 karar/izleme kaydı. 17 birleştirme farkı yeni tasarımda giderildi. SAHA'nın 110 bloğu, 16 korunan bloğu ve 720 planlı dakikası değiştirilmedi; yeni eğitmen gelişimi ayrı uygulama ekidir.
+
+İNCELEME KAPSAMI
+Listelenen klasörlerde 281 öğe; 54 alınan Markdown kaynak; 3 özgün PDF üzerinde 4 kaynak sayfanın görsel kontrolü. 281 öğenin tamamı ayrıntılı okunmuş sayılmaz. 07 kaynak raporu, her metnin ayrıntılı/konu taraması sınırını belirtir. Eski kişiye özel tarihler, sonuçlar ve beyanlar boş yeni formlara taşınmadı.
+
+DAĞITIM
+Butunlesik_Egitmen_Kalite_Tam_Paket_v1.1.0.zip: kurucu/eğitmen/kalite kullanımı; Egitmene_Ozel klasöründe SAHA cevap anahtarları ve yeni vaka çözümleme notları vardır. Kamuya dağıtmayın.
+Genel_Egitmen_Kalite_Paketi_v1.1.0.zip: özel klasör ve ona giden bağlantılar dışlanmış genel çalışma paketi. İçinde orijinal Drive korpusu ve kişi dosyaları yoktur. Dağıtım hakkı ve hedef kitle kurumca ayrıca belirlenir.
+20_Butunlesik_Arac_Sablonlari_v1.1.0.zip: 20 boş araç ve taşınabilir dizin.
+
+KULLANIM
+HTML formlar tarayıcıda düzenlenebilir; otomatik kayıt yapmaz. Doldurunca yazdır/PDF ile kurumun onaylı güvenli yerine kaydedin. Yeni BT-C profili, tarihli NETZ kuralı ve SAHA katılımcı puanları ayrı kalır. Yeni öneri G2 insan onayından ve katılımcıya önceden duyurudan sonra uygulanır. Gerçek kuruluş, kohort, kişi sonucu, faaliyet izni, görevlendirme ve 11 SAHA kararı beklemektedir.
+
+DOĞRULAMA
+86 yapı/uyum kontrolü geçti; 339 yerel bağlantı doğrulandı. PDF'nin 25 sayfası incelenmiş render zinciriyle doğrulandı. Tarayıcı provası varsa 11 numaralı kayıtta; ayrıntılı yapı kontrolü 12 numaralı kayıttadır. Arşiv kontrolleri 13 numaralı kayıtta ayrıca tutulur.
+
+DEĞİŞMEYEN KAYNAKLAR
+Beceri 1.5.0 ve Pusula 1.2.0 yeni bütünleşik 1.1.0 modele eşlenir. Türkiye kitabı 1.2.1, tarihli Office ve SAHA kaynak sürümleri korunur. Kaynak Drive belgeleri değiştirilmedi. Site yayını ve kurulu beceri eşitlemesinin sonucu üst teslim raporunda doğrulanır; resmî sertifika veya hukuk onayı değildir.

@@ -1,0 +1,17 @@
+{
+  "tarih": "2026-12-09",
+  "surum": "1.1.0",
+  "ortam": "Pusula 1.2.0 yerel önizleme; masaüstü ve 390 × 844 tarayıcı görünüm ayarı",
+  "kontroller": [
+    "Yeni bütünleşik giriş, 8 yetkinlik / 24 gösterge / 10 atölye / 20 araç ve bileşen sürümleri görüldü.",
+    "BT-A10 bağlantısı açıldı; dakika, bireysel kanıt, kontrol ve Plan B açıklamaları görüldü.",
+    "Dar ekranda yeni atölye ve araç bölümleri okunabilir; belge yatay taşması görülmedi. 390 piksel pencerede kaydırma çubuğu hariç içerik genişliği 375 pikseldi.",
+    "BT-FO-14 araması ilgili araç sonucunu getirdi ve 20 araç kütüphanesine ulaştı.",
+    "BT-02 bağlantısı açıldı; 24 gösterge / 48 boş düzey-kanıt hücresi ve sekiz genel kayıt alanı bulundu.",
+    "Açıkça kurgusal deneme metni girildi, ekranda görüldü; yenileme sonrası boşaldı. Otomatik kaydetmeme açıklaması davranışla uyumlu.",
+    "20 araç ZIP'i bağlantıdan indirildi; dosya mevcut yerel kanonik ZIP ile ayrıca karşılaştırılır.",
+    "Geçici ekran ayarı sıfırlandı ve kontrol sekmesi kapatıldı."
+  ],
+  "sonuc": "GECTI",
+  "sinir": "Bu prova gerçek kişi verisi veya sonuç üretmedi. Ekran boyutu kontrolü gerçek telefon/donanım veya tam WCAG testi değildir. Kamu yayını native yayın kaydında ayrıca doğrulanır."
+}

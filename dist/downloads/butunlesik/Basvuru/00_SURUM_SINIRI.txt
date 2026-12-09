@@ -1,0 +1,1 @@
+Başvuru bileşenleri değiştirilmeden korunmuştur. Genel Pusula 1.2.0 ana kaynaktır. Yeni BT-EGITMEN-35 programının süre, rubrik ve gözlem önerileri ayrıca G2 onayı gerektirir. SAHA özel kuralları bütün programlara taşınmaz.

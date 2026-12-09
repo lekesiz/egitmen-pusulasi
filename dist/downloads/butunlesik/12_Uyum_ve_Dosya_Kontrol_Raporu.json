@@ -1,0 +1,441 @@
+{
+  "tarih": "2026-12-09",
+  "surum": "1.1.0",
+  "kontrol_sayisi": 86,
+  "gecen": 86,
+  "hata": 0,
+  "yerel_baglanti_sayisi": 339,
+  "kontroller": [
+    {
+      "kontrol": "Model: competencies",
+      "sonuc": "GECTI",
+      "aciklama": "8"
+    },
+    {
+      "kontrol": "Model: forms",
+      "sonuc": "GECTI",
+      "aciklama": "20"
+    },
+    {
+      "kontrol": "Model: workshops",
+      "sonuc": "GECTI",
+      "aciklama": "10"
+    },
+    {
+      "kontrol": "Model: practice_cases",
+      "sonuc": "GECTI",
+      "aciklama": "10"
+    },
+    {
+      "kontrol": "Model: stages",
+      "sonuc": "GECTI",
+      "aciklama": "26"
+    },
+    {
+      "kontrol": "Model: gates",
+      "sonuc": "GECTI",
+      "aciklama": "8"
+    },
+    {
+      "kontrol": "Model: methods",
+      "sonuc": "GECTI",
+      "aciklama": "16"
+    },
+    {
+      "kontrol": "Model: units",
+      "sonuc": "GECTI",
+      "aciklama": "8"
+    },
+    {
+      "kontrol": "Model: findings",
+      "sonuc": "GECTI",
+      "aciklama": "17"
+    },
+    {
+      "kontrol": "Model: sources",
+      "sonuc": "GECTI",
+      "aciklama": "54"
+    },
+    {
+      "kontrol": "24 gözlenebilir gösterge",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "A–Z eksiksiz ve tekil",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Bileşen sürümleri",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C1 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C2 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C3 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C4 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C5 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C6 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C7 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-C8 bağlantı ve izlenebilirlik",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A01 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A01 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A02 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A02 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A03 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A03 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A04 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A04 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A05 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A05 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A06 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A06 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A07 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A07 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A08 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A08 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A09 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A09 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A10 süre ve sıralama",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-A10 uygulama tanımı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Toplam 35 net saat ve ayrı molalar",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Mikro öğretim kapasitesi",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "N/O ile gözlenen sıfır farklı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Toplama kuralı ve insan G2 kararı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Üç başarı profili ayrı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "SAHA çekirdeği ve zaman sınırı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "SAHA 20 dakikalık gerçek blok eşleştirmesi",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "11 gerçek karar bekliyor",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Kaynak inceleme kapsamı dürüst",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Genel modelde eğitmen çözüm notu yok",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "10 katılımcı kartı, çözüm ayrı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-01 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-02 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-03 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-04 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-05 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-06 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-07 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-08 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-09 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-10 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-11 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-12 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-13 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-FO-14 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-01 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-02 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-03 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-04 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-05 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "BT-06 boş düzenlenebilir form",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Rubrikte 24 gösterge ve 48 kanıt/düzey alanı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Başvuru el kitabı değişmedi",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "27 genel form değişmedi",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Tam SAHA 1.1.0 değişmedi",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "20 araç arşivi tam ve sağlam",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "HTML dosya ve başlık bağlantıları",
+      "sonuc": "GECTI",
+      "aciklama": "339 yerel bağlantı; hata: []"
+    },
+    {
+      "kontrol": "Word içindekiler bağlantıları",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Word 13 bölüm, 24 gösterge",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Word tablo başlıkları tekrar eder",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "PDF 25 sayfa ve boş sayfa yok",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "PDF Türkçe metin ve içerik korunmuş",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Son PDF incelenmiş render ile aynı",
+      "sonuc": "GECTI",
+      "aciklama": ""
+    },
+    {
+      "kontrol": "Yeni metinlerde eski kişi ve erişim bilgisi yok",
+      "sonuc": "GECTI",
+      "aciklama": "[]"
+    },
+    {
+      "kontrol": "Tarayıcı uygulama provası",
+      "sonuc": "GECTI",
+      "aciklama": "Bu prova gerçek kişi verisi veya sonuç üretmedi. Ekran boyutu kontrolü gerçek telefon/donanım veya tam WCAG testi değildir. Kamu yayını native yayın kaydında ayrıca doğrulanır."
+    }
+  ],
+  "sinir": "Bu kontroller yapı, belge uyumu ve dosya bütünlüğüdür; gerçek uygulama, başarı, yetki veya kuruluş onayı değildir."
+}

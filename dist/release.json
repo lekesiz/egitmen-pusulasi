@@ -1,0 +1,431 @@
+{
+  "version": "1.2.0",
+  "component_versions": {
+    "site": "1.2.0",
+    "handbook": "1.2.0",
+    "forms": "1.2.0",
+    "skill": "1.5.0",
+    "turkeyHandbook": "1.2.1",
+    "turkeyForms": "1.1.0",
+    "turkeyWorkbook": "1.1.0",
+    "sahaApplication": "1.0.0",
+    "integratedFramework": "1.1.0",
+    "sahaCurrentApplication": "1.1.0"
+  },
+  "counts": {
+    "stages": 26,
+    "gates": 8,
+    "forms": 27,
+    "methods": 16,
+    "units": 8,
+    "modalities": 6,
+    "cases": 10,
+    "sources": 25
+  },
+  "resources": [
+    {
+      "path": "index.html",
+      "bytes": 2062,
+      "sha256": "469c9235cf772de1a6be415dc8cfee0077644d50bd8a2136de051dfa3755fd1b"
+    },
+    {
+      "path": "app.mjs",
+      "bytes": 57080,
+      "sha256": "394303ed4940263f048b81dd0326803ba61a5285d3c6d30b6bc3bd45dfc777eb"
+    },
+    {
+      "path": "core.mjs",
+      "bytes": 14889,
+      "sha256": "872a22cbc49a1b2fa2ea5297d798a5067f6a8938e68e464f64069acaa7efd13b"
+    },
+    {
+      "path": "workbook.mjs",
+      "bytes": 3353,
+      "sha256": "24d3105552dde467d06ee754cb664ef55b9709024b1db7602772b477e1cfdb61"
+    },
+    {
+      "path": "exports.mjs",
+      "bytes": 17728,
+      "sha256": "ba6a9a25a43633bebeccb8160b0067ae745865fdd4fe8f332a8d2ff9d7e221ec"
+    },
+    {
+      "path": "integrated.mjs",
+      "bytes": 13191,
+      "sha256": "f1af7738f2cc667192bf6e3ac575abc938d33aa1a18caa9a0ffa387476b3abd8"
+    },
+    {
+      "path": "style.css",
+      "bytes": 22998,
+      "sha256": "abce0fde5e7bccc3ef64b0344f82eb7b00662b99ad686fcd521bffc0ee3d2286"
+    },
+    {
+      "path": "content.json",
+      "bytes": 473558,
+      "sha256": "1286aa702be27c7a2e7119ac9e6524143c661f0ea535120488e69e7ea0742b87"
+    },
+    {
+      "path": "downloads/Egitmen_Pusulasi_El_Kitabi_1.2.0.html",
+      "bytes": 345056,
+      "sha256": "052e2b5fecb90159e729fb972f2915fdf0c986a019323ed3a8e1e3b15928ffa5"
+    },
+    {
+      "path": "downloads/27_Genel_Form_Sablonlari_1.2.0.zip",
+      "bytes": 56954,
+      "sha256": "da39ba89fb48685b95557f37b67412ae38f758b32e80db89af500d63ffd5affc"
+    },
+    {
+      "path": "downloads/Ornek_Egitim_Uygulama_Plani_1.2.0.html",
+      "bytes": 33432,
+      "sha256": "c936001069a43f5957721cf4ae36ce2c166947bee4951db68796d26f2d939f3f"
+    },
+    {
+      "path": "downloads/formlar/F01_Genel_Form_Sablonu.html",
+      "bytes": 4699,
+      "sha256": "9d89ab4e00b26d4c9acb93fc04dfacaf59c1481de6a4897df49765eea0428c17"
+    },
+    {
+      "path": "downloads/formlar/F02_Genel_Form_Sablonu.html",
+      "bytes": 4633,
+      "sha256": "67057b5c0066b11d5553f63dcd67e813526caaf3440eac0b314cbf0ca0bcedb6"
+    },
+    {
+      "path": "downloads/formlar/F03_Genel_Form_Sablonu.html",
+      "bytes": 4911,
+      "sha256": "809a36244291bf7fe9911b0a7cffd8d80038558a77f47cf32a8b9e062d1509e5"
+    },
+    {
+      "path": "downloads/formlar/F04_Genel_Form_Sablonu.html",
+      "bytes": 5927,
+      "sha256": "f861f154a27100333daf5c45f9713aeaedaf9305b1fd9cdb06360bdccb003e88"
+    },
+    {
+      "path": "downloads/formlar/F05_Genel_Form_Sablonu.html",
+      "bytes": 4652,
+      "sha256": "707c8c4a2d8cbe3d846d092f00dee5eed326b7b03ae5a5aff21908ce4dc44ba2"
+    },
+    {
+      "path": "downloads/formlar/F06_Genel_Form_Sablonu.html",
+      "bytes": 4665,
+      "sha256": "be4d50d19dd7accb4a642e554a7c1154536074f830bb1463ecc23d69af001674"
+    },
+    {
+      "path": "downloads/formlar/F07_Genel_Form_Sablonu.html",
+      "bytes": 4808,
+      "sha256": "9952c5719643110d4d3adb4fd4be16512426637647704a6a98161ffdf635810b"
+    },
+    {
+      "path": "downloads/formlar/F08_Genel_Form_Sablonu.html",
+      "bytes": 4629,
+      "sha256": "97802a96d7edcfe04b920a5a91c299214b15164e0a3ac60a9f8233d72c21382d"
+    },
+    {
+      "path": "downloads/formlar/F09_Genel_Form_Sablonu.html",
+      "bytes": 4682,
+      "sha256": "922ff7f345582efff0471330ec3a4a4da83411ce66b5dc4b38d7fbc7461fc911"
+    },
+    {
+      "path": "downloads/formlar/F10_Genel_Form_Sablonu.html",
+      "bytes": 4771,
+      "sha256": "4042b3b68a3e4155f8b24d885a0e28b2050c0980d1de227080445f069f305abd"
+    },
+    {
+      "path": "downloads/formlar/F11_Genel_Form_Sablonu.html",
+      "bytes": 4663,
+      "sha256": "a956eadee37671d15453e6a4f008d998ed7009849b977972bf7f4381310e8077"
+    },
+    {
+      "path": "downloads/formlar/F12_Genel_Form_Sablonu.html",
+      "bytes": 4667,
+      "sha256": "c337953c8a12b9817b9fec7ca2cfecf93a6628e1a255ee0e44c81f079fbe0e1f"
+    },
+    {
+      "path": "downloads/formlar/F13_Genel_Form_Sablonu.html",
+      "bytes": 7241,
+      "sha256": "078ea39d13523218c2d5d66845b7a536a4bca2150ef99abe3dd053c2b56f75ae"
+    },
+    {
+      "path": "downloads/formlar/F14_Genel_Form_Sablonu.html",
+      "bytes": 4590,
+      "sha256": "6641723d457fc744fdc0526c7448121b7835329797c8f13d3da113fc9078419e"
+    },
+    {
+      "path": "downloads/formlar/F15_Genel_Form_Sablonu.html",
+      "bytes": 4639,
+      "sha256": "d558e5df3175ecf46139d356657fcdc4494707922764ff166d9e91665fa754df"
+    },
+    {
+      "path": "downloads/formlar/F16_Genel_Form_Sablonu.html",
+      "bytes": 4834,
+      "sha256": "6bf2c611df74fa00fdae9966019a403a3913320404768fc3ed69fe121f8f624a"
+    },
+    {
+      "path": "downloads/formlar/F17_Genel_Form_Sablonu.html",
+      "bytes": 4779,
+      "sha256": "772b56bcdedb03f5680c36875c8edcd81b5d133b89fa578589b23c19cab8dda1"
+    },
+    {
+      "path": "downloads/formlar/F18_Genel_Form_Sablonu.html",
+      "bytes": 4839,
+      "sha256": "d674a39390fb5b9d475bda45abcdb883ec8118a4edc5c4658719f88b6b488dc6"
+    },
+    {
+      "path": "downloads/formlar/F19_Genel_Form_Sablonu.html",
+      "bytes": 4728,
+      "sha256": "cf7ccd53309f605fbbbb2fae51442a3dd8feaa2b4d3859a91c94de85fe19da3c"
+    },
+    {
+      "path": "downloads/formlar/F20_Genel_Form_Sablonu.html",
+      "bytes": 4728,
+      "sha256": "bfff321f18fe5b305d683982d5e0f41afc0eded9d36285d2492e8a808732ef89"
+    },
+    {
+      "path": "downloads/formlar/F21_Genel_Form_Sablonu.html",
+      "bytes": 4630,
+      "sha256": "3bc97c235250494eb2c19572bd7b62c037b330710db8d0e27b41e6cbd023e5c7"
+    },
+    {
+      "path": "downloads/formlar/F22_Genel_Form_Sablonu.html",
+      "bytes": 5043,
+      "sha256": "a83bed82afcfca22376cfe5049dfd9388ae0042d8e1ef39e23538772bb82ba30"
+    },
+    {
+      "path": "downloads/formlar/F23_Genel_Form_Sablonu.html",
+      "bytes": 4767,
+      "sha256": "45c466ba6d9a9e3b5db3cf91f11023f6ce4e6c31f5ebc0d7976707e8aeaf39e1"
+    },
+    {
+      "path": "downloads/formlar/F24-A_Genel_Form_Sablonu.html",
+      "bytes": 4709,
+      "sha256": "74f7e8c2687c8cce993bcce2492dab38db9dbf30ce47ba5c08ab3bd467dce96b"
+    },
+    {
+      "path": "downloads/formlar/F24-B_Genel_Form_Sablonu.html",
+      "bytes": 4747,
+      "sha256": "e96046cfee927f8371fdc1a51f2f1fd774962f228bea2110a6a01ff9017285ef"
+    },
+    {
+      "path": "downloads/formlar/F25_Genel_Form_Sablonu.html",
+      "bytes": 4794,
+      "sha256": "6431a15c872c3fceb19e4395534bc31db2dca8abccbd1206f63c5c31ddb06f7a"
+    },
+    {
+      "path": "downloads/formlar/F26_Genel_Form_Sablonu.html",
+      "bytes": 4688,
+      "sha256": "9c17a5a7188860a8ae004f114825fcdb5ca9de83ae1762ebac063b2be42dfd54"
+    },
+    {
+      "path": "downloads/butunlesik/00_BURADAN_BASLAYIN.html",
+      "bytes": 6340,
+      "sha256": "8328137c68aafdfe960fa229497c71b4d7ed8836ff78d31575d3605a7d590c02"
+    },
+    {
+      "path": "downloads/butunlesik/00_OKUMA_VE_DAGITIM_NOTU.txt",
+      "bytes": 2635,
+      "sha256": "ed5de1b3f7a60ccc09d731ce1444b3911b169fd150ef823f8f9987e6019cb6bf"
+    },
+    {
+      "path": "downloads/butunlesik/01_Butunlesik_El_Kitabi_1.1.0.docx",
+      "bytes": 65640,
+      "sha256": "4ae2c92d36f6af6c0e9bb8447592cc94f79d4e0c61521855b6f06b0fd2f95e45"
+    },
+    {
+      "path": "downloads/butunlesik/01_Butunlesik_El_Kitabi_1.1.0.html",
+      "bytes": 68414,
+      "sha256": "d281c1eb95e25bd7f39fc749fa36e5f53b7575ad8fc3d2cf71ce5232bdc3473b"
+    },
+    {
+      "path": "downloads/butunlesik/01_Butunlesik_El_Kitabi_1.1.0.pdf",
+      "bytes": 383564,
+      "sha256": "a182c0158f610784effee0a46c901709a420034bb7131e7bc3b39dce95415cc8"
+    },
+    {
+      "path": "downloads/butunlesik/02_Egitmen_Yetistirme_35_Saat_10_Atolye.html",
+      "bytes": 36473,
+      "sha256": "03ea7c7cb8e053dace69d2efb2a5f3a19f8a0e369008cccda6e25a46d1061db6"
+    },
+    {
+      "path": "downloads/butunlesik/03_Qualiopi_Pusula_Formateur_Eslestirmesi.html",
+      "bytes": 46401,
+      "sha256": "31dcec8570ad8fb77b4d43663750cd33e1b41235dc9aa04ad9b32e34a3403a07"
+    },
+    {
+      "path": "downloads/butunlesik/04_SAHA_Butunlesik_Uygulama_Eki.html",
+      "bytes": 11058,
+      "sha256": "0bdf6c2353d2636017a460841b5948fac3726837d7fbf78dadb4d97c4878962c"
+    },
+    {
+      "path": "downloads/butunlesik/05_Arac_ve_Form_Dizini.html",
+      "bytes": 5332,
+      "sha256": "1b18e9c8cdbe41940165f2b932206439de729a40f02961051ab8c0c8e92a7015"
+    },
+    {
+      "path": "downloads/butunlesik/06_Baslatma_ve_Takip_Plani.html",
+      "bytes": 8142,
+      "sha256": "c5ddb71faba4e032fcb01c92fed45217c709da502a2b5b248a2315784454083f"
+    },
+    {
+      "path": "downloads/butunlesik/07_Kaynak_Inceleme_ve_Birlestirme_Raporu.html",
+      "bytes": 24879,
+      "sha256": "b761c71ecbe5832a1c031b169413bd9d9e6522fd3658f30d7049f8e0ced7c1cc"
+    },
+    {
+      "path": "downloads/butunlesik/08_Butunlesik_Model_ve_Kaynak_Kaydi.json",
+      "bytes": 243326,
+      "sha256": "943b0e0853eba52a2b94b3d27d932444b0404b11abcd37ddf52e4ce57661c9a5"
+    },
+    {
+      "path": "downloads/butunlesik/09_Atolye_Vaka_ve_Uygulama_Kartlari.html",
+      "bytes": 10881,
+      "sha256": "b8a45246864492f677c75d8b0396cfc0db036a8c7d291efe51e9f32b1e713f65"
+    },
+    {
+      "path": "downloads/butunlesik/10_PDF_Gorsel_Kontrol_Kaydi.json",
+      "bytes": 739,
+      "sha256": "3468f7e8e98ac3e90779469d1a2c4d169fab287e4e09d1da44f1dc1f868d4d56"
+    },
+    {
+      "path": "downloads/butunlesik/11_Tarayici_Uygulama_Kontrolu.json",
+      "bytes": 1360,
+      "sha256": "7568ef603b61312dac8e01d099c57232c1201b2cddc4793390a2f3828048473d"
+    },
+    {
+      "path": "downloads/butunlesik/12_Uyum_ve_Dosya_Kontrol_Raporu.json",
+      "bytes": 9823,
+      "sha256": "bb142c61f69eb911c96fcaadaeb20dd1589807d726d7ea740764a8791606bdcf"
+    },
+    {
+      "path": "downloads/butunlesik/20_Butunlesik_Arac_Sablonlari_v1.1.0.zip",
+      "bytes": 53552,
+      "sha256": "2d5605ddb59814128b4c7cdba04f4f2104c9eaf509f5615076d11e46dbfaa505"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-01.html",
+      "bytes": 5712,
+      "sha256": "1d456c0693415491de98badc182e09ec407b72c3f250f635ec00a5c780d3158e"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-02.html",
+      "bytes": 12231,
+      "sha256": "fc90fead4407ae9052a4bdcb30cf56d792db90737ce3eb0c25708a36ba2e6e09"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-03.html",
+      "bytes": 5914,
+      "sha256": "69113e561c9653a32d299680008b9024c68953fe165cda3dc40dcc3918091267"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-04.html",
+      "bytes": 5850,
+      "sha256": "1f19913f700c1ccea1a59c00c033cb02ed63b990e53ac02593e0e04da8fff7de"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-05.html",
+      "bytes": 5817,
+      "sha256": "7795a90d6229af19586093f151132a8713c08a67c37a793a71f69520a5008c29"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-06.html",
+      "bytes": 5842,
+      "sha256": "6fc17fd24205110c1598ca4dc7c08f406848f4b3abd1251c68a0637f8a3479eb"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-01.html",
+      "bytes": 5678,
+      "sha256": "3ca613b5e15d52521d01472553b5b16bfb9d1580071fccf86c9dd7a2fffdeb6f"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-02.html",
+      "bytes": 5705,
+      "sha256": "0c2c789939fe2fb0aebe977df958cfdc9e9d768f724a3b88694538251843d87f"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-03.html",
+      "bytes": 5644,
+      "sha256": "df1426eb0e9a5f7920572524fc304e2c364972565e47a4f9c7e9eff29fa8fd76"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-04.html",
+      "bytes": 5781,
+      "sha256": "a8c2c72ef66dab404dee3e2675fd4e9a43e1db48b35a040efd1600c2deab2478"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-05.html",
+      "bytes": 5603,
+      "sha256": "8405737f8a1343ee786ebb3b75ee2c404907259da3df3650d5e8ce32a760f2e9"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-06.html",
+      "bytes": 5697,
+      "sha256": "d2177b5d37d5de1bb5d04611644886ebf69882e083118c0f6642a2d7cabea9ae"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-07.html",
+      "bytes": 5846,
+      "sha256": "6b909bf4ce84e131dd1cf2e8a8c8d43629f18e4cae916d822731e983a56186a9"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-08.html",
+      "bytes": 5857,
+      "sha256": "3b93d6ef52076ad3b0a8bd77f487dc3834bba15565cda22ab634bdfab9aa55d0"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-09.html",
+      "bytes": 5728,
+      "sha256": "c5f00eb1dcf25518d808ead7b42758e84c93679988817de3dd30d955e53c72f8"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-10.html",
+      "bytes": 5723,
+      "sha256": "72f74cd71cd2104bce23c96975638f90a1dc73f085c2fb28129753b110adcf3e"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-11.html",
+      "bytes": 5804,
+      "sha256": "6a9929d335674bd299d4c263a0cb61ce3ca12049a0e87cc25355c077b7341bac"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-12.html",
+      "bytes": 5804,
+      "sha256": "280f416ffd8c0b6c47755c6b05bbeb3a80591e656d45b911226d2944c7ae0981"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-13.html",
+      "bytes": 5819,
+      "sha256": "74324695371306f7e84f99f09c967f548c8beea64434ef2aaea1eeb8231c6950"
+    },
+    {
+      "path": "downloads/butunlesik/Araclar/BT-FO-14.html",
+      "bytes": 5706,
+      "sha256": "a9e328c065668a0a91e23a3d3a93c81a600bd63f5834c46029c77f4475e3f3fb"
+    },
+    {
+      "path": "downloads/butunlesik/Basvuru/00_SURUM_SINIRI.txt",
+      "bytes": 242,
+      "sha256": "70c1128241220378cfd19a4d24dccba5dd146c1acbaea35b48e064da3259d5f6"
+    },
+    {
+      "path": "downloads/butunlesik/Basvuru/27_Genel_Form_Sablonlari_1.2.0.zip",
+      "bytes": 56954,
+      "sha256": "da39ba89fb48685b95557f37b67412ae38f758b32e80db89af500d63ffd5affc"
+    },
+    {
+      "path": "downloads/butunlesik/Basvuru/Egitmen_Pusulasi_El_Kitabi_1.2.0.html",
+      "bytes": 345056,
+      "sha256": "052e2b5fecb90159e729fb972f2915fdf0c986a019323ed3a8e1e3b15928ffa5"
+    },
+    {
+      "path": "downloads/butunlesik/Genel_Egitmen_Kalite_Paketi_v1.1.0.zip",
+      "bytes": 624100,
+      "sha256": "528882f1e2529220f8d66e68b6cff84f80b890ccd8222aa82929fd7373bf9613"
+    }
+  ],
+  "historical_files": [
+    "downloads/Egitmen_Pusulasi_El_Kitabi_1.0.html",
+    "downloads/27_Genel_Form_Sablonlari_1.0.zip",
+    "downloads/Ornek_Egitim_Uygulama_Plani.html",
+    "downloads/Egitmen_Pusulasi_El_Kitabi_1.1.0.html",
+    "downloads/27_Genel_Form_Sablonlari_1.1.0.zip",
+    "downloads/Ornek_Egitim_Uygulama_Plani_1.1.0.html"
+  ],
+  "integrated_version": "1.1.0"
+}
