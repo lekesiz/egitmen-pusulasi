@@ -2,8 +2,11 @@
 
 Qualiopi süreç referansını, eğitmen yetiştirmeyi ve eğitim içeriğinin kalitesini aynı çalışma yolunda birleştiren Türkçe web rehberi.
 
-**Canlı site:** [Eğitmen Pusulası](https://egitmen-pusulasi.netz-informa-2781.chatgpt.site/)  
-**Bütünleşik eğitim yolu:** [Atölyeler, yeterlikler ve araçlar](https://egitmen-pusulasi.netz-informa-2781.chatgpt.site/#/butunlesik)
+**Canlı site (Railway):** [Eğitmen Pusulası](https://egitmen-pusulasi-web-production.up.railway.app/)
+
+**Bütünleşik eğitim yolu:** [Atölyeler, yeterlikler ve araçlar](https://egitmen-pusulasi-web-production.up.railway.app/#/butunlesik)
+
+**Önceki Sites yayını:** [Eğitmen Pusulası — Sites](https://egitmen-pusulasi.netz-informa-2781.chatgpt.site/)
 
 ## İçerik
 
@@ -21,6 +24,8 @@ Site ve genel el kitabı sürümü **1.2.0**; bütünleşik eğitmen çerçevesi
 `Staticfile`, yalnız `dist/` klasörünü sunar. `railpack.json` statik dosya sağlayıcısını seçer; Railpack sunucuyu hazırlar. Uygulama `#/...` adresleriyle gezindiğinden sunucuda sayfa yönlendirme yedeği gerekmez; var olmayan bir indirme gerçek 404 yanıtı verir.
 
 Railway hizmeti `lekesiz/egitmen-pusulasi` deposunun `main` dalına bağlanır. Katılımcı veri tabanı veya gizli ortam değişkeni gerekmez. `.openai/hosting.json`, önceki Sites yayınının kimliğidir ve Railway tarafından kullanılmaz.
+
+9 Aralık 2026 canlı yayın kontrolünde 121 uygulama sayfası masaüstü ve 390 piksel mobil görünümde açıldı; sayfa düzeyinde yatay taşma görülmedi. 47 HTML formunun her birinde örnek bir alanın düzenlenmesi ve yenilemede kaydedilmemiş değişikliğin temizlenmesi doğrulandı. Formlarda toplam 401 yazılabilir alan vardır. 87 yayın dosyasının tamamı depo kopyalarıyla birebir eşleşti; 1.018 yerel bağlantı, altı ZIP ve PDF kısmi okuması kontrol edildi. PDF, Word, genel paket, iki form paketi, çevrimdışı el kitabı ve program HTML/JSON indirmeleri tarayıcıdan denendi. Bu teknik kontrol, tam erişilebilirlik veya resmî eğitim uygunluğu belgelendirmesi değildir.
 
 ## Yerelde çalıştırma
 
@@ -61,7 +66,8 @@ python3 scripts/validate-distribution.py
 | `dist/exports.mjs` | Genel el kitabı, program ve form çıktıları. |
 | `dist/downloads/` | Genel rehberler ve 27 form. |
 | `dist/downloads/butunlesik/` | Bütünleşik el kitabı, 20 araç ve genel çalışma paketi. |
-| `.openai/hosting.json` | Mevcut Sites projesinin yayın kimliği ve statik çıktı dizini. |
+| `.openai/hosting.json` | Önceki Sites projesinin yayın kimliği ve statik çıktı dizini. |
+| `Staticfile`, `railpack.json` | Railway'de yalnız `dist/` klasörünü sunan yayın yapılandırması. |
 
 ## Veri ve kullanım sınırı
 
